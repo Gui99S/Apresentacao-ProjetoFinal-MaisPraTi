@@ -1,0 +1,81 @@
+.slide {
+  min-width: 100vw;
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 4rem;
+  box-sizing: border-box;
+}
+
+.slide-content {
+  max-width: 1200px;
+  width: 100%;
+  z-index: 1;
+}
+
+.slide-number {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--color-text-muted);
+  opacity: 0.5;
+}
+
+/* Estilos para conteúdo dos slides */
+.slide h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.slide h2 {
+  font-size: 3rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.slide p {
+  font-size: 1.25rem;
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.slide .subtitle {
+  font-size: 1.5rem;
+  color: var(--color-text-muted);
+  font-weight: 300;
+  margin-bottom: 2rem;
+}
+
+/* Capa específica */
+.cover-slide {
+  text-align: center;
+}
+
+.cover-slide h1 {
+  font-size: 5rem;
+  font-family: 'Pacifico', cursive;
+  color: var(--color-text-primary);
+  margin-bottom: 2rem;
+}
+
+.cover-slide .subtitle {
+  font-size: 2rem;
+  color: var(--color-text-secondary);
+}
+
+/* Animação de destaque */
+.highlight {
+  color: cyan;
+  font-weight: 600;
+}
